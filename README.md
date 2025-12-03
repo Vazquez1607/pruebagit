@@ -1,2 +1,30 @@
-# Gestion_Colaborativa
-Se simulará el trabajo en equipo dentro de un repositorio compartido. Forma un grupo de máximo cinco integrantes y designa un repositorio principal en GitHub. Cada integrante deberá hacer un fork o recibir acceso al repositorio, clonar el proyecto y contribuir con un archivo propio (por ejemplo, una propuesta, un script o documentación). 
+\# 📘 Proyecto: Gestión Colaborativa
+
+
+
+\## ✅ Checklist de desarrollo
+
+
+
+\- \[x] Planificación: definición de roles y objetivos
+
+\- \[x] Diseño: estructura de carpetas y documentación técnica
+
+\- \[ ] Implementación: desarrollo de funciones colaborativas
+
+\- \[ ] Pruebas: verificación de conflictos y resolución
+
+
+
+\## 📂 Evidencias
+
+Las capturas y comandos usados están en la carpeta `/evidencias/`.
+
+
+
+\## 🔗 Repositorio
+
+https://github.com/Vazquez1607/Gestion\_Colaborativa
+
+
+
